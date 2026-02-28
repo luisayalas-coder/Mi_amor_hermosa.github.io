@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfumes Elegance</title>
+
+  <style>
+    * {
+      margin: 200;
+      padding: 0;
+      box-decoration-break: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #f8f5f2;
+      color: #333;
+    }
+
+    header {
+      background-color: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      letter-spacing: 2px;
+    }
+
+    .hero {
+      height: 60vh;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+      url('https://images.unsplash.com/photo-1585386959984-a415522316f8');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      flex-direction: column;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background-color: #d4af37;
+      border: none;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #b8962e;
+    }
+
+    .container {
+      padding: 50px 10%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 32px;
+    }
+
+    .perfumes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .price {
+      color: #d4af37;
+      font-size: 20px;
+      margin: 10px 0;
+    }
+
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    @media(max-width: 768px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    PERFUMES ELEGANCE
+  </header>
+
+  <section class="hero">
+    <h1>Descubre tu esencia</h1>
+    <p>Fragancias exclusivas para cada personalidad</p>
+    <button class="btn" onclick="window.location.href='coleccion.html'">Ver Colección</button>
+
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">Nuestra Colección</h2>
+
+    <div class="perfumes">
+      
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de" alt="Perfume 1">
+        <div class="card-content">
+          <h3>Golden Essence</h3>
+          <p>Notas florales y amaderadas.</p>
+          <div class="price">$89</div>
+          <button class="btn">Comprar</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f" alt="Perfume 2">
+        <div class="card-content">
+          <h3>Midnight Rose</h3>
+          <p>Romántico y sofisticado.</p>
+          <div class="price">$95</div>
+          <button class="btn">Comprar</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600180758890-6a0a5a7e2c1e" alt="Perfume 3">
+        <div class="card-content">
+          <h3>Ocean Breeze</h3>
+          <p>Fresco y energizante.</p>
+          <div class="price">$79</div>
+          <button class="btn">Comprar</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Perfumes Elegance | Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
